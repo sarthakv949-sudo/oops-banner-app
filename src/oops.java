@@ -1,5 +1,16 @@
 public class oops {
-    static void main() {
+    public static void main(String[] args) {
+
         System.out.println("OOPS");
+
+
+        System.out.println(" *****   *****   *****   ***** ");
+        System.out.println("*     * *     * *     * *     ");
+        System.out.println("*     * *     * *     * *     ");
+        System.out.println("*     * *     * ******* ******");
+        System.out.println("*     * *     * *            *");
+        System.out.println("*     * *     * *            *");
+        System.out.println(" *****   *****  *        *****");
+
     }
 }
